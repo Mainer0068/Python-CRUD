@@ -1,0 +1,73 @@
+body {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 20px
+}
+
+h1 {
+    color: #0a46bee5
+}
+
+nav a {
+    margin-right: 10px;
+}
+
+.success {
+    color: blue;
+}
+
+.error {
+    color: red;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+}
+
+.form-container {
+    max-width: 400px;
+    /* idk what this comment meant in the original code lol */
+    margin: 0 auto;
+    /* nvm I know what these mean now, I read them wrong lmao */
+    background-color: rgb(26, 8, 227);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1)
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"] {
+    flex: 1;
+    /* input expands to fill empty space*/
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn {
+    display: block;
+    margin: 15px auto 0;
+    padding: 8px 20px;
+    background-color: #0059b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #00FFFF;
+}
+

@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Update Shapes and Colors</h2>
+<form method="POST">
+    <label>Color: <input type="text" name="color" value="{{ color.color }}" required></label><br>
+    <label>Shape: <input type="text" name="shape" value="{{ color.shape }}" required></label><br>
+    <label>Name: <input type="text" name="name" value="{{ color.name }}"></label><br>
+    <label>Why?: <input type="text" name="why" value="{{ color.why }}"></label><br>
+    
+    <button type="submit">Save Changes</button>
+</form>
+{% endblock %}

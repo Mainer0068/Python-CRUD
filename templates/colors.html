@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>All Colors</h2>
+<table border="1" id="colorsTable">
+    <tr>
+        <th>Color</th>
+        <th>Shape</th>
+        <th>Name</th>
+        <th>Why?</th>
+    </tr>
+    {% for color in colors %}
+    <tr>
+        <td>{{ color.color }}</td>
+        <td>{{ color.shape }}</td>
+        <td>{{ color.name }}</td>
+        <td>{{ color.why }}</td>
+        <td>
+            <a href="{{ url_for('update_color', id=color.id) }}">Edit</a> |
+            <a href="{{ url_for('delete_colors', id=color.id) }}" class="delete-link">Delete</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

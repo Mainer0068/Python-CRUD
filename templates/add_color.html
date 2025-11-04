@@ -1,0 +1,28 @@
+{%extends 'base.html'%}
+{% block content %}
+<h2>Add New Colors and Shapes</h2>
+<form method="POST" id="addColorFrom" class="form-container">
+    <div class="form-group">
+        <label for="color">Colors: </label>
+        <input type="text" id="color" name="color" required>
+    </div>
+
+    <div class="form-group">
+        <label for="shape">Shapes: </label>
+        <input type="text" id="shape" name="shape" required>
+    </div>
+
+    <div class="form-group">
+        <label for="name">name: </label>
+        <input type="text" id="name" name="name">
+    </div>
+
+    <div class="form-group">
+        <label for="Why">Why?: </label>
+        <input type="text" id="why" name="why">
+    </div>
+    <button type="submit" class="btn">Add Color</button>
+</form>
+{% endblock %}
+
+
